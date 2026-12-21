@@ -25,4 +25,7 @@ import "./features/enableFeatures.js";
 import "./ui/customUI.js";
 import "./ui/customGuideAction.js";
 import "./features/autoFrameRate.js";
-import "./ui/clock.js";
+//import "./ui/clock.js";
+const style = document.createElement('style');
+style.innerHTML = 'ytlr-guide-entry-renderer[guide-entry-type="FEshorts"] { display: none !important; }';
+document.head.appendChild(style);
